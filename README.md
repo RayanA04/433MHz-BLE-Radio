@@ -1,0 +1,102 @@
+# 433 MHz BLE Radio Board
+
+A battery-powered 433 MHz transceiver you control from your phone. An **ESP32-C3** talks to the phone over Bluetooth Low Energy and drives a **CC1101** sub-GHz radio through an SMA antenna. It runs from a 1-cell LiPo that charges over USB-C.
+
+Designed in **KiCad 10**: 2-layer, 60 x 35 mm.
+
+![Top render](docs/images/render-top.png)
+<!-- Export from KiCad 3D Viewer: File > Export Current View as PNG. Save as docs/images/render-top.png -->
+
+| | |
+|---|---|
+| **Status** | v1.0 design complete (schematic, layout, fab files). Not yet fabricated. |
+| **Schematic** | [docs/schematic.pdf](docs/schematic.pdf) |
+| **Fab files** | [fab/](fab/) (Gerbers + drill) |
+| **Build notes** | [docs/build-guide.md](docs/build-guide.md) |
+
+## Features
+
+- 433 MHz transmit and receive (CC1101 module, E07-M1101S)
+- BLE control from a phone (ESP32-C3-MINI-1)
+- USB-C: charging, power, and native USB serial/JTAG for programming and debug (no USB-UART chip)
+- 1S LiPo charging (MCP73831, 500 mA) with load sharing, so the board runs while it charges
+- Battery voltage monitoring on the ADC
+- 50 ohm coplanar RF trace to an edge-mount SMA, with a pi-match footprint for tuning
+- RESET and BOOT buttons, status LED, charge LED, UART debug header
+
+## Block diagram
+
+![Block diagram](docs/images/block-diagram.png)
+
+Power flows top to bottom: USB-C or battery > power path > 3.3 V LDO > ESP32 and radio.
+Data flows left to right: phone > BLE > ESP32 > SPI > CC1101 > antenna.
+
+## Key design decisions
+
+**Load-sharing power path.** With USB plugged in, a Schottky diode (D1) feeds the system rail from VBUS while the MCP73831 charges the battery. When USB is removed, a 100k pull-down turns on a P-MOSFET (Q1) and the battery takes over. The charger never has to supply the load and the battery at the same time.
+
+**LDO instead of a switching regulator.** An AP2112K-3.3 is simple, quiet (good next to a radio), and cheap. The tradeoff: with ~250 mV dropout, it can't hold 3.3 V once the battery drops below about 3.55 V. A buck-boost is the v2 fix.
+
+**50 ohm RF trace.** The CC1101 antenna output runs to the SMA as a straight coplanar waveguide with ground, sized for 50 ohms on 1.6 mm FR-4, with a via fence on both sides and a solid ground plane underneath. A 0R + two DNP capacitors form a pi-network placeholder so the match can be tuned on the bench.
+
+**Two antennas, opposite ends.** The 433 MHz SMA sits on one short edge and the ESP32's 2.4 GHz PCB antenna overhangs the other, with a copper keepout under it.
+
+**Strapping pins left alone.** The radio uses IO3 to IO7 and IO10, none of which are strapping pins. IO2, IO8 and IO9 have pull-ups so the chip always boots correctly.
+
+**USB ESD protection.** A USBLC6-2SC6 sits right at the connector on the D+/D- lines.
+
+**Custom part.** The E07-M1101S radio module isn't in any KiCad library, so I drew its symbol and footprint from the datasheet's mechanical drawing (in `hardware/rayan_parts`).
+
+## Pin map (ESP32-C3)
+
+| Pin | Function |
+|---|---|
+| IO0 | VBAT_SENSE (ADC, 1:2 divider) |
+| IO1 | Status LED |
+| IO3 | CC1101 GDO0 |
+| IO4 / IO5 / IO6 | SPI SCK / MISO / MOSI |
+| IO7 | CC1101 CSN |
+| IO10 | CC1101 GDO2 |
+| IO9 | BOOT button (10k pull-up) |
+| IO2, IO8 | Strapping, 10k pull-ups |
+| IO18 / IO19 | USB D- / D+ |
+| IO20 / IO21 | Debug UART RX / TX (J4) |
+
+## Bill of materials
+
+About 40 parts, all passives 0603. Full table in [docs/build-guide.md](docs/build-guide.md#parts-list-bom).
+
+| Ref | Part |
+|---|---|
+| U4 | ESP32-C3-MINI-1 |
+| U5 | EBYTE E07-M1101S (CC1101) |
+| U2 | MCP73831-2 LiPo charger |
+| U3 | AP2112K-3.3 LDO |
+| U1 | USBLC6-2SC6 ESD |
+| Q1 / D1 | DMG2305UX P-FET / B5819W Schottky |
+| J1 / J2 / J3 / J4 | USB-C / JST-PH battery / SMA edge / 1x4 UART |
+
+## Renders
+
+| Top | Bottom | Angled |
+|---|---|---|
+| ![](docs/images/render-top.png) | ![](docs/images/render-bottom.png) | ![](docs/images/render-angle.png) |
+
+## Repo layout
+
+```
+hardware/   KiCad project (.kicad_pro, .kicad_sch, .kicad_pcb) + rayan_parts library
+docs/       schematic PDF, renders, build guide
+fab/        Gerber + drill zip
+firmware/   (planned) ESP32 BLE-to-CC1101 bridge
+```
+
+## Next version
+
+- Buck-boost regulator so the full battery range is usable
+- 4-layer stackup for a cleaner RF ground
+- PCB trace antenna option instead of the SMA
+
+## Legal note
+
+Low-power 433 MHz devices are licence-exempt in Canada under ISED rules. This board is for transmitting to and receiving from my own devices only.
