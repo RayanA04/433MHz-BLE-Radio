@@ -416,7 +416,7 @@
         "uuid": "021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
       }
     ],
-    "used_designators": "Q1,R5,#PWR15",
+    "used_designators": "Q1,#FLG1-4,R5-8,#PWR15-22,U3,C3-5",
     "variants": []
   },
   "sheets": [
