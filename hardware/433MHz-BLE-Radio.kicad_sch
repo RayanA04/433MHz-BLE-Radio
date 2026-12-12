@@ -203,6 +203,192 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_Coaxial"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0.254 3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_Coaxial"
+				(at 2.921 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.778 0)
+					(mid 0.222 -1.8079)
+					(end -1.778 -0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.778 0.508)
+					(mid 0.2221 1.8084)
+					(end 1.778 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "In"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "Ext"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
@@ -4272,6 +4458,262 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "rayan_parts:E07-M1101S"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "rayan_parts:E07-M1101S"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "E07-M1101S_0_1"
+				(rectangle
+					(start -7.62 10.16)
+					(end 12.7 -10.16)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "E07-M1101S_1_1"
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 5.08 180)
+					(length 2.54)
+					(name "GDO0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "CSN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "MOSI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "MISO/GDO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 2.54 180)
+					(length 2.54)
+					(name "GDO2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -12.7 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -2.54 180)
+					(length 2.54)
+					(name "ANT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 -12.7 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 219.71 12.7)
@@ -4331,6 +4773,16 @@
 		)
 		(uuid "284d04d7-9faf-41f2-a032-a92f0ec8f557")
 	)
+	(text "ESP32-C3"
+		(exclude_from_sim no)
+		(at 155.956 94.488 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9b685ca3-b631-496b-92d1-31ea4b8c47d5")
+	)
 	(text "USB-C INPUT"
 		(exclude_from_sim no)
 		(at 110.236 15.24 0)
@@ -4358,6 +4810,12 @@
 		(uuid "038fe6fe-4f03-4d51-bd44-743d81851fea")
 	)
 	(junction
+		(at 217.17 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "094b0df8-e28d-4202-a986-2df54bff7b45")
+	)
+	(junction
 		(at 33.02 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4370,10 +4828,22 @@
 		(uuid "21ebd301-0c87-4c0e-8681-030ce73fb6c1")
 	)
 	(junction
+		(at 222.25 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "381d33ec-668a-4217-96b0-26409e791cdc")
+	)
+	(junction
 		(at 251.46 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3e70682d-33a3-44b2-9ef3-d148adcf37ab")
+	)
+	(junction
+		(at 189.23 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4381b22c-11e1-4908-80b7-43f1d8ce37ed")
 	)
 	(junction
 		(at 20.32 118.11)
@@ -4392,6 +4862,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "65731130-2d4b-444e-a2b2-35b6e87222a8")
+	)
+	(junction
+		(at 198.12 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6648d295-a05f-4513-9cd7-72bc83d861dd")
 	)
 	(junction
 		(at 241.3 25.4)
@@ -4435,6 +4911,12 @@
 		(color 0 0 0 0)
 		(uuid "cbcb8839-5644-471e-9329-a2fcc39a98e6")
 	)
+	(junction
+		(at 222.25 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e722c918-b05f-44fb-91bd-09ae5ddbe032")
+	)
 	(no_connect
 		(at 45.72 62.23)
 		(uuid "52934331-9e58-4a09-9bc9-9db337645974")
@@ -4472,6 +4954,16 @@
 			(type default)
 		)
 		(uuid "08242248-1d53-491b-92a3-d0e00b097c3e")
+	)
+	(wire
+		(pts
+			(xy 207.01 139.7) (xy 222.25 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "099b667d-f4df-4d0e-aa6b-11314050b5b5")
 	)
 	(wire
 		(pts
@@ -4532,6 +5024,16 @@
 			(type default)
 		)
 		(uuid "10b6839b-1e4c-4d72-8021-45c2c50e764a")
+	)
+	(wire
+		(pts
+			(xy 234.95 138.43) (xy 234.95 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1124bb6d-4cb3-48e2-b023-39a026c3a267")
 	)
 	(wire
 		(pts
@@ -4655,6 +5157,26 @@
 	)
 	(wire
 		(pts
+			(xy 207.01 140.97) (xy 207.01 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f79cf0b-e8cb-4b44-aed4-47d5c76e1b16")
+	)
+	(wire
+		(pts
+			(xy 234.95 125.73) (xy 234.95 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f950b1b-b655-4ea7-ba86-2b94763a89cb")
+	)
+	(wire
+		(pts
 			(xy 251.46 59.69) (xy 254 59.69)
 		)
 		(stroke
@@ -4735,6 +5257,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 125.73) (xy 222.25 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d05fd9b-19fd-41f4-8a3f-70572e2aea5d")
+	)
+	(wire
+		(pts
 			(xy 76.2 71.12) (xy 76.2 74.93)
 		)
 		(stroke
@@ -4775,6 +5307,26 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 125.73) (xy 234.95 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54feab4b-103e-484b-8429-c44c4d776588")
+	)
+	(wire
+		(pts
+			(xy 198.12 99.06) (xy 198.12 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "552aa5d0-29e6-4e45-8fe9-f9e656cca7a5")
+	)
+	(wire
+		(pts
 			(xy 261.62 72.39) (xy 264.16 72.39)
 		)
 		(stroke
@@ -4782,6 +5334,16 @@
 			(type default)
 		)
 		(uuid "5a1c4da3-dd62-4de0-af84-a6da6e923315")
+	)
+	(wire
+		(pts
+			(xy 198.12 97.79) (xy 189.23 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e455842-52c1-466f-8080-6a011b85dd3e")
 	)
 	(wire
 		(pts
@@ -4825,6 +5387,16 @@
 	)
 	(wire
 		(pts
+			(xy 209.55 97.79) (xy 198.12 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67495b1c-818f-4785-8613-9755854b0efa")
+	)
+	(wire
+		(pts
 			(xy 59.69 36.83) (xy 59.69 33.02)
 		)
 		(stroke
@@ -4852,6 +5424,16 @@
 			(type default)
 		)
 		(uuid "6e63c75a-d72d-43a1-8887-fa5aeaaa3eed")
+	)
+	(wire
+		(pts
+			(xy 204.47 118.11) (xy 213.36 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70cf544a-100f-4f73-b057-9f54e49b1042")
 	)
 	(wire
 		(pts
@@ -4895,6 +5477,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 118.11) (xy 179.07 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "777a9177-fe4a-4ab1-bb24-acd72875da11")
+	)
+	(wire
+		(pts
 			(xy 260.35 25.4) (xy 264.16 25.4)
 		)
 		(stroke
@@ -4915,6 +5507,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 96.52) (xy 189.23 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c67f916-6492-4d23-8c5b-2c14ef7c780e")
+	)
+	(wire
+		(pts
 			(xy 30.48 69.85) (xy 30.48 85.09)
 		)
 		(stroke
@@ -4922,6 +5524,26 @@
 			(type default)
 		)
 		(uuid "7cfe0bc6-fd6e-4e0a-afcc-9e073adab050")
+	)
+	(wire
+		(pts
+			(xy 207.01 148.59) (xy 207.01 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84f31c35-e5ce-46b9-9846-cf35da457e39")
+	)
+	(wire
+		(pts
+			(xy 215.9 149.86) (xy 217.17 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85bba4aa-fb23-47a8-91d0-91ee8bc49aec")
 	)
 	(wire
 		(pts
@@ -4975,6 +5597,16 @@
 	)
 	(wire
 		(pts
+			(xy 191.77 135.89) (xy 190.5 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e5cdef5-a669-436a-b686-4f865cb9c3a7")
+	)
+	(wire
+		(pts
 			(xy 124.46 163.83) (xy 124.46 166.37)
 		)
 		(stroke
@@ -5012,6 +5644,16 @@
 			(type default)
 		)
 		(uuid "976a19fb-3270-45b0-8429-ed8f30f1a28c")
+	)
+	(wire
+		(pts
+			(xy 170.18 120.65) (xy 179.07 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a56937e-25ad-4309-8d75-087c557a6bbd")
 	)
 	(wire
 		(pts
@@ -5115,6 +5757,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 120.65) (xy 213.36 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b14303af-6a7b-42c8-b5c4-c1963d1f7b28")
+	)
+	(wire
+		(pts
 			(xy 137.16 158.75) (xy 128.27 158.75)
 		)
 		(stroke
@@ -5152,6 +5804,26 @@
 			(type default)
 		)
 		(uuid "bf6b5900-9726-4455-b68a-21d5f1f4050e")
+	)
+	(wire
+		(pts
+			(xy 189.23 97.79) (xy 189.23 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0691b67-2d45-40e8-93f4-01b703d79f06")
+	)
+	(wire
+		(pts
+			(xy 209.55 99.06) (xy 209.55 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2587604-497e-471c-b86a-7da91666ad25")
 	)
 	(wire
 		(pts
@@ -5195,6 +5867,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 139.7) (xy 222.25 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c92a3759-e76b-4b77-8f48-9eb845a11da0")
+	)
+	(wire
+		(pts
 			(xy 190.5 41.91) (xy 198.12 41.91)
 		)
 		(stroke
@@ -5212,6 +5894,16 @@
 			(type default)
 		)
 		(uuid "cd5a122c-295d-4a3a-96d1-d11dca231910")
+	)
+	(wire
+		(pts
+			(xy 170.18 125.73) (xy 179.07 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cef03700-b10b-49e9-9bab-7bf11a54766d")
 	)
 	(wire
 		(pts
@@ -5335,6 +6027,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 149.86) (xy 215.9 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e58cfa75-04e5-48b8-96a7-1dafce0206b7")
+	)
+	(wire
+		(pts
 			(xy 39.37 123.19) (xy 50.8 123.19)
 		)
 		(stroke
@@ -5355,6 +6057,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 123.19) (xy 179.07 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaf8a37c-6918-4626-93f7-83c2a729c53b")
+	)
+	(wire
+		(pts
 			(xy 106.68 151.13) (xy 116.84 151.13)
 		)
 		(stroke
@@ -5362,6 +6074,16 @@
 			(type default)
 		)
 		(uuid "eb2f4627-0480-48a7-be6c-67cab08437b4")
+	)
+	(wire
+		(pts
+			(xy 220.98 149.86) (xy 217.17 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb74c69f-6ee4-4f30-a0f9-389b63d28b0b")
 	)
 	(wire
 		(pts
@@ -5455,6 +6177,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 135.89) (xy 222.25 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f84f0d35-cb25-4d08-941b-a24ead9f900b")
+	)
+	(wire
+		(pts
 			(xy 106.68 123.19) (xy 149.86 123.19)
 		)
 		(stroke
@@ -5462,6 +6194,16 @@
 			(type default)
 		)
 		(uuid "f9aa7ce7-7685-4571-a6b0-9c04ceb05a7d")
+	)
+	(wire
+		(pts
+			(xy 186.69 135.89) (xy 185.42 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc05a169-16cc-4ea2-a078-6749b9e7f5bf")
 	)
 	(wire
 		(pts
@@ -5482,6 +6224,26 @@
 			(type default)
 		)
 		(uuid "fe8a6cd3-c72d-41f2-8830-59608df846d6")
+	)
+	(wire
+		(pts
+			(xy 204.47 125.73) (xy 222.25 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fea2bb94-f024-48c5-b103-7c79dd44d4e6")
+	)
+	(label "SPI_SCK"
+		(at 170.18 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "01049701-92d6-43ec-a292-02d088a4ba79")
 	)
 	(label "USB_DP"
 		(at 116.84 130.81 180)
@@ -5512,6 +6274,16 @@
 			(justify left bottom)
 		)
 		(uuid "36a5c127-dd97-4a89-bd14-58345423c8f2")
+	)
+	(label "SPI_MISO"
+		(at 170.18 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3809bf2b-be7f-49ee-ab51-fc39da34d10f")
 	)
 	(label "VBAT"
 		(at 234.95 72.39 0)
@@ -5553,6 +6325,16 @@
 		)
 		(uuid "72e1cb76-bf90-4c22-bc85-f96349a25871")
 	)
+	(label "RF_GDO0"
+		(at 213.36 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "789dbcbe-a100-43b0-b41d-66c749e5ed81")
+	)
 	(label "USB_DN"
 		(at 83.82 66.04 0)
 		(effects
@@ -5593,6 +6375,16 @@
 		)
 		(uuid "89b0bdb8-f63e-4f81-be76-2900dfd45c4c")
 	)
+	(label "RF_CSN"
+		(at 170.18 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8d0a900b-dacc-4650-8a3e-bd875afb9a25")
+	)
 	(label "VBAT_SENSE"
 		(at 39.37 123.19 0)
 		(effects
@@ -5632,6 +6424,16 @@
 			(justify left bottom)
 		)
 		(uuid "bb2b9e2d-9402-4e7d-bc30-40c0c03f1173")
+	)
+	(label "SPI_MOSI"
+		(at 170.18 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c368a183-6ea1-41c0-96ad-66d7055e81fd")
 	)
 	(label "USB_DN"
 		(at 68.58 66.04 180)
@@ -5692,6 +6494,16 @@
 			(justify left bottom)
 		)
 		(uuid "eb389a05-43cc-4e68-92af-6966d9b689ca")
+	)
+	(label "RF_GDO2"
+		(at 213.36 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f053e0a5-1169-44dd-8711-5d05d11f7eb5")
 	)
 	(label "VBUS"
 		(at 198.12 57.15 180)
@@ -6101,6 +6913,84 @@
 			(project "433MHz-BLE-Radio"
 				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 207.01 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0f9757e2-0528-46a3-8601-8cf826abb0dc")
+		(property "Reference" "#PWR043"
+			(at 207.01 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 207.01 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 207.01 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 207.01 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d82cbea-5d5e-478a-864b-6286a8606480")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -7713,6 +8603,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 215.9 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "380692d7-7fad-4e73-84ba-9ad858906891")
+		(property "Reference" "#PWR042"
+			(at 215.9 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 215.9 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b148eb8a-bece-408b-ae71-367675e03fa1")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
 		(at 76.2 63.5 0)
 		(unit 1)
@@ -8124,6 +9092,162 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 234.95 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "454bc54d-366d-4964-b888-fe4398f28c51")
+		(property "Reference" "#PWR044"
+			(at 234.95 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 234.95 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 234.95 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76273561-92d3-4703-948f-b18af6e9439a")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 198.12 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "46a94cdf-a991-4f17-a3ee-55a4e8940b4b")
+		(property "Reference" "#PWR038"
+			(at 198.12 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 198.12 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 198.12 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "daeaa081-c91f-4cca-8397-63a7b6c41cb0")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 241.3 31.75 0)
 		(unit 1)
@@ -8441,6 +9565,319 @@
 			(project "433MHz-BLE-Radio"
 				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 234.95 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53eca803-8244-4572-b756-94864bd102f0")
+		(property "Reference" "C12"
+			(at 239.776 136.144 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DNP"
+			(at 240.03 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 235.9152 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 234.95 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "994e71b2-7ae1-43bf-98d2-c5b125eb0357")
+		)
+		(pin "2"
+			(uuid "18340a75-c88f-47f4-8d4c-acde4beb25b2")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 209.55 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "582bbe17-f39b-4041-af56-c6e52d453ffd")
+		(property "Reference" "#PWR039"
+			(at 209.55 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 209.55 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 209.55 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df0643bf-941b-4cd6-a670-d7136475a6a7")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 207.01 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5ff56b99-669f-434e-adf8-44e96af02dac")
+		(property "Reference" "C13"
+			(at 211.836 146.304 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DNP"
+			(at 212.09 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 207.9752 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 207.01 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d7fc9947-673f-43cf-a163-3434f0fbb490")
+		)
+		(pin "2"
+			(uuid "581975ae-629e-434b-ade1-bba4d62e1402")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 189.23 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63a2a0ca-c7d0-4f59-aca8-483bf0944f4a")
+		(property "Reference" "#PWR026"
+			(at 189.23 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 185.42 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 189.23 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae0142d2-57d5-4c8d-a3c9-eec69d73e8d6")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -9787,6 +11224,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 222.25 149.86 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ad58621-7d82-4a9f-bcf9-e62a05747b47")
+		(property "Reference" "J4"
+			(at 226.06 148.2724 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_Coaxial"
+			(at 226.06 150.8124 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 222.25 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 222.25 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ed0505d0-e9b9-4538-8d52-d5bbdc66cfbd")
+		)
+		(pin "1"
+			(uuid "480a46c6-5d53-4296-bf06-b30c36345e53")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_FET:Q_PMOS_GSD")
 		(at 185.42 41.91 0)
 		(mirror y)
@@ -10270,6 +11789,111 @@
 		)
 	)
 	(symbol
+		(lib_id "rayan_parts:E07-M1101S")
+		(at 189.23 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a456011c-5945-4cdd-bdc2-dfdffbeaea9d")
+		(property "Reference" "U5"
+			(at 191.3733 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 189.23 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "rayan_parts:E07-M1101S"
+			(at 189.23 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 189.23 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "7af6f9e6-4c55-4d29-84ae-c92d917a8e12")
+		)
+		(pin "1"
+			(uuid "a28e8904-a0db-4e22-a019-e3e53e4e72aa")
+		)
+		(pin "2"
+			(uuid "b9e4bac4-f448-431e-8b48-f30d6f0c3977")
+		)
+		(pin "10"
+			(uuid "9884d393-3095-42da-9847-35732c3229ab")
+		)
+		(pin "3"
+			(uuid "f71ddbc1-ea27-41be-b78f-db4bc41fcbfc")
+		)
+		(pin "9"
+			(uuid "34b3fd37-8850-4822-a0af-797f32cb5496")
+		)
+		(pin "7"
+			(uuid "9666522f-7638-4f05-9d05-fa7e3103f9a8")
+		)
+		(pin "6"
+			(uuid "74fb2b1e-8f80-4c77-bbc2-9f971b03416b")
+		)
+		(pin "8"
+			(uuid "6e28e569-86de-4e0e-b1d6-133a02b53846")
+		)
+		(pin "5"
+			(uuid "098ae03a-7c00-436c-8385-b7b2d1f273ae")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 133.35 116.84 0)
 		(unit 1)
@@ -10420,6 +12044,84 @@
 			(project "433MHz-BLE-Radio"
 				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 185.42 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae3808d6-770d-43fb-9df9-4f8faf8262bb")
+		(property "Reference" "#PWR040"
+			(at 185.42 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 185.42 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 185.42 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f02aae42-f16b-42ec-90e1-a30425d09df0")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -11085,6 +12787,88 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 209.55 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d800b445-4794-4e2a-ab72-ff47d0a29a56")
+		(property "Reference" "C10"
+			(at 213.36 101.5999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 213.36 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.5152 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 209.55 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "499352a7-966a-410c-83d0-389d2cbf2a4a")
+		)
+		(pin "2"
+			(uuid "89c1bfe9-5b9f-4e1c-b7ae-b3407304dc51")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 120.65 113.03 0)
 		(unit 1)
 		(body_style 1)
@@ -11160,6 +12944,170 @@
 			(project "433MHz-BLE-Radio"
 				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 222.25 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "decdce21-9a83-44da-ac75-7cb924b0205c")
+		(property "Reference" "R13"
+			(at 224.79 130.8099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0R"
+			(at 224.79 133.3499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 220.472 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 222.25 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "630f87e0-89e7-4841-9357-766d3026fa19")
+		)
+		(pin "1"
+			(uuid "23183c38-523a-4113-8ff6-9aaff2e39aea")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 198.12 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e12dab4a-ed70-4217-b39b-e855a4c922f9")
+		(property "Reference" "C9"
+			(at 201.93 101.5999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 201.93 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 199.0852 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 198.12 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fcbe9f50-b480-4933-ae0a-b3cf4748f046")
+		)
+		(pin "2"
+			(uuid "b76de38b-377d-4612-88d9-72e3b9cc7e21")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -11400,6 +13348,84 @@
 			(project "433MHz-BLE-Radio"
 				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 190.5 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eda59863-245c-447a-8de8-052aad276f08")
+		(property "Reference" "#PWR041"
+			(at 190.5 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 190.5 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 190.5 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a9db363d-2649-4e59-bb93-a27ceeb473e0")
+		)
+		(instances
+			(project "433MHz-BLE-Radio"
+				(path "/021be606-c59c-4c82-90dc-1c0e2f9e4aa7"
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
