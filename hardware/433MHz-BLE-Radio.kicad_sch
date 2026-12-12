@@ -9579,7 +9579,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "53eca803-8244-4572-b756-94864bd102f0")
 		(property "Reference" "C12"
 			(at 239.776 136.144 0)
@@ -9736,7 +9736,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "5ff56b99-669f-434e-adf8-44e96af02dac")
 		(property "Reference" "C13"
 			(at 211.836 146.304 0)
