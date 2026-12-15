@@ -11740,7 +11740,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "E07-M1101S"
 			(at 184.15 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
