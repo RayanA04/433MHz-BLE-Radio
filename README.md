@@ -2,10 +2,11 @@
 
 A battery-powered 433 MHz transceiver you control from your phone. An **ESP32-C3** talks to the phone over Bluetooth Low Energy and drives a **CC1101** sub-GHz radio through an SMA antenna. It runs from a 1-cell LiPo that charges over USB-C.
 
-Designed in **KiCad 10**: 2-layer, 60 x 35 mm.
+Designed in **KiCad 10**: 2-layer, 78 x 49 mm.
 
-![Top render](docs/images/render-top.png)
-<!-- Export from KiCad 3D Viewer: File > Export Current View as PNG. Save as docs/images/render-top.png -->
+| Top | Bottom |
+|---|---|
+| ![Top render](docs/images/render-top.png) | ![Bottom render](docs/images/render-bottom.png) |
 
 | | |
 |---|---|
