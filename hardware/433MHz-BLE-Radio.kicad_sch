@@ -12295,7 +12295,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 44.45 144.78 90)
+		(at 44.45 144.78 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -12307,25 +12307,25 @@
 		(fields_autoplaced yes)
 		(uuid "c2b0b068-4c99-4483-af0f-c4577a85ae13")
 		(property "Reference" "D3"
-			(at 48.26 141.9224 90)
+			(at 46.99 145.0974 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "LED"
-			(at 48.26 144.4624 90)
+			(at 46.99 147.6374 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
