@@ -8,6 +8,8 @@ Designed in **KiCad 10**: 2-layer, 78 x 49 mm.
 |---|---|
 | ![Top render](docs/images/render-top.png) | ![Bottom render](docs/images/render-bottom.png) |
 
+**[Spin the board in 3D](docs/433MHz-BLE-Radio.stl)** (GitHub's interactive STL viewer)
+
 | | |
 |---|---|
 | **Status** | v1.0 design complete (schematic, layout, fab files). Not yet fabricated. |
